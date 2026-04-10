@@ -10,14 +10,14 @@ int main() {
 	setlocale(LC_ALL, "RU");
 
 	int rows{}, columns{};
-	std::cout << "Ââåäèòå êîëè÷åñòâî ñòðîê: ";
+	std::cout << "Ð’Ð²ÐµÐ´Ð¸Ñ‚Ðµ ÐºÐ¾Ð»Ð¸Ñ‡ÐµÑÑ‚Ð²Ð¾ ÑÑ‚Ñ€Ð¾Ðº: ";
 	std::cin >> rows;
-	std::cout << "Ââåäèòå êîëè÷åñòâî ñòîëáöîâ: ";
+	std::cout << "Ð’Ð²ÐµÐ´Ð¸Ñ‚Ðµ ÐºÐ¾Ð»Ð¸Ñ‡ÐµÑÑ‚Ð²Ð¾ ÑÑ‚Ð¾Ð»Ð±Ñ†Ð¾Ð²: ";
 	std::cin >> columns;
 	int** matrix{ create_two_dim_array(rows, columns) };
 
 	fill_two_dim_array(matrix, rows, columns);
-	std::cout << "Òàáëèöà óìíîæåíèÿ:" << std::endl;
+	std::cout << "Ð¢Ð°Ð±Ð»Ð¸Ñ†Ð° ÑƒÐ¼Ð½Ð¾Ð¶ÐµÐ½Ð¸Ñ:" << std::endl;
 	print_two_dim_array(matrix, rows, columns);
 	delete_two_dim_array(matrix, rows);
 
